@@ -1,5 +1,12 @@
-body{
-    font-family: arial, sans-serif;
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.spectral-extralight {
+  font-family: "Spectral", serif;
+  font-weight: 200;
+  font-style: normal;
 }
 
 .navigation {
@@ -8,8 +15,9 @@ body{
     top: 10px;
     justify-content: center;
     background-color: #b5c5ff;
-    padding: 10px;
+    padding: 20px 20px;
     border-radius: 20px;
+    margin-bottom: 30px;
 }
 
 .navigation button {
@@ -25,4 +33,46 @@ img {
     padding: 10px;
     border-radius: 30px;
     border: 10px solid #dff1ff;
+}
+
+button a {
+    color: #000000;
+    font-family: "Spectral", serif;
+    font-weight: 200;
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.gallery {
+    columns: 300px 3;
+    column-gap: 16px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 16xpx;
+}
+
+.card .label {
+position: absolute;
+left: 0;
+right: 0;
+bottom: 5px;
+padding: 14px;
+background: rgba(97, 160, 255, 0.85);
+border-radius: 0 0 15px 15px;
+color: white;
+font-weight: 800;
+transform: translateY(100%);
+transition: transform 2s;
+}
+.card {
+    position: relative;
+    display: block;
+    break-inside: avoid;
+}
+
+.card img {
+display: block;
+width: 100%;
+height: auto;
+transition: transform 3s;
 }

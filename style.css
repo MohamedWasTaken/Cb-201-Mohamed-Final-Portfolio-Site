@@ -7,7 +7,22 @@ body{
     position: sticky;
     top: 10px;
     justify-content: center;
-    background-color: #c9d5ff;
+    background-color: #b5c5ff;
     padding: 10px;
+    border-radius: 20px;
+}
 
+.navigation button {
+    background-color: #d9ebff;
+    border: 1px solid #ffffff;
+    padding: 10px 50px;
+    margin: 0 50px;
+    border-radius: 10px;
+}
+
+img {
+    margin: 10px auto;
+    padding: 10px;
+    border-radius: 30px;
+    border: 10px solid #dff1ff;
 }
